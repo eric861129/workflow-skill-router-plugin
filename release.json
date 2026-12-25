@@ -1,7 +1,7 @@
 {
   "canonical_repository": "https://github.com/eric861129/Workflow-skill-router",
   "channel": "latest",
-  "source_revision": "758bdc477967d7b16f84265feb3a8d8000eeccde",
+  "source_revision": "c5f7464acc4086a187781efe251f8bb90721b952",
   "target_repository": "https://github.com/eric861129/workflow-skill-router-plugin",
-  "version": "2.2.0"
+  "version": "2.2.1"
 }

@@ -1,10 +1,10 @@
 # Upstream provenance
 
 This repository is a generated, standalone distribution of Workflow Skill
-Router Plugin version `2.2.0`.
+Router Plugin version `2.2.1`.
 
 - Canonical repository: https://github.com/eric861129/Workflow-skill-router
-- Canonical source revision: `758bdc477967d7b16f84265feb3a8d8000eeccde`
+- Canonical source revision: `c5f7464acc4086a187781efe251f8bb90721b952`
 - Distribution repository: https://github.com/eric861129/workflow-skill-router-plugin
 
 Changes to runtime code, tests, the Skill, or bundled assets must originate in

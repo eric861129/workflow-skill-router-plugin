@@ -12,8 +12,8 @@ classifies work as Single, Phased, or Managed Goal work, discovers the
 available capabilities, and selects the smallest sufficient Skill set without
 replacing runtime permissions, approval policies, or tool access controls.
 
-This standalone repository contains Plugin version `2.2.0`, generated
-from canonical source revision `758bdc477967d7b16f84265feb3a8d8000eeccde`.
+This standalone repository contains Plugin version `2.2.1`, generated
+from canonical source revision `c5f7464acc4086a187781efe251f8bb90721b952`.
 
 [![HOL Plugin Scanner](https://github.com/eric861129/workflow-skill-router-plugin/actions/workflows/hol-plugin-scanner.yml/badge.svg?branch=main)](https://github.com/eric861129/workflow-skill-router-plugin/actions/workflows/hol-plugin-scanner.yml)
 
@@ -22,7 +22,7 @@ from canonical source revision `758bdc477967d7b16f84265feb3a8d8000eeccde`.
 Install the immutable release tag rather than the moving `main` branch:
 
 ```powershell
-codex plugin marketplace add eric861129/workflow-skill-router-plugin --ref v2.2.0
+codex plugin marketplace add eric861129/workflow-skill-router-plugin --ref v2.2.1
 codex plugin add workflow-skill-router@workflow-skill-router-plugin
 codex plugin list
 ```

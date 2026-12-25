@@ -67,6 +67,6 @@
     "skills/workflow-skill-router/references/routing-protocol.md"
   ],
   "schema_version": "1.0",
-  "source_revision": "758bdc477967d7b16f84265feb3a8d8000eeccde",
-  "version": "2.2.0"
+  "source_revision": "c5f7464acc4086a187781efe251f8bb90721b952",
+  "version": "2.2.1"
 }
